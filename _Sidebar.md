@@ -1,2 +1,0 @@
-- [Getting Started](/wiki/getting-started)
-- [Sending Messages](/wiki/sending-messages)
